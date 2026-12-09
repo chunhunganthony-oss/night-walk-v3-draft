@@ -12,6 +12,10 @@ I'd love you to give it a try. What surprised you? Where did you get stuck? Whic
 
 **[Share feedback or report a bug](https://github.com/chunhunganthony-oss/night-walk-v3-draft/issues)** — please include the chapter, your device and browser, and what happened.
 
+## Latest V3 update
+
+More comfortable touch controls, three-stage hints that pause the puzzle, clearer rain clues in chapter 11, immediate completion saves, and a new chapter 15 ending. Chapter 13 keeps its original time puzzle.
+
 ## How to play
 
 Open the game in your browser and follow each chapter's controls. On phones, rotate to landscape and use the touch buttons. No player account is required.
