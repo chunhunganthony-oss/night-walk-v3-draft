@@ -1,0 +1,31 @@
+{
+  "id": "./",
+  "name": "Still Smiling: Night Walk",
+  "short_name": "Night Walk",
+  "description": "A small boy. A long way home. Seven darkly playful puzzles.",
+  "start_url": "./?app=1",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "landscape",
+  "background_color": "#101010",
+  "theme_color": "#101010",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

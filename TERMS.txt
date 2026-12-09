@@ -1,0 +1,9 @@
+NIGHT WALK — FREE DEMO TERMS
+
+The publisher permits you to play this game free of charge and download a copy for your own personal, non-commercial use.
+
+Except for rights provided by applicable law or GitHub’s terms (including viewing and forking the public repository on GitHub), these terms do not grant permission to resell, redistribute, rebrand, or create derivative versions of the game, or reuse its code, artwork, music, video or branding in other projects. Contact the publisher through this repository for additional permission.
+
+Rights not expressly granted are reserved to their respective holders. These terms grant only rights the publisher is entitled to grant and do not override any applicable third-party terms.
+
+This is an experimental demo provided as available, without guarantees of compatibility or uninterrupted availability. Nothing here excludes rights that cannot lawfully be excluded.
