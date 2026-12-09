@@ -14,7 +14,9 @@ I'd love you to give it a try. What surprised you? Where did you get stuck? Whic
 
 ## Latest V3 update
 
-More comfortable touch controls, three-stage hints that pause the puzzle, clearer rain clues in chapter 11, immediate completion saves, and a new chapter 15 ending. Chapter 13 keeps its original time puzzle.
+Chapters 11–15 now have larger mobile views and longer walking routes, matching the scale of the earlier chapters. Chapter 11 has three distinct crossings, including a new middle twist. The original chapter 13 time puzzle and the chapter 15 homecoming remain.
+
+This version also includes comfortable touch controls, three-stage hints that pause the puzzle, and immediate completion saves.
 
 ## How to play
 
