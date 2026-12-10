@@ -14,6 +14,8 @@ I'd love you to give it a try. What surprised you? Where did you get stuck? Whic
 
 ## Latest V3 update
 
+Chapter 11 now has a visible stone block guarding the portal entrance. Walk into it to stop safely; hold Jump to clear it and enter the portal deliberately. Failed attempts recover at the nearby checkpoint.
+
 Chapters 11–15 now have larger mobile views and longer walking routes, matching the scale of the earlier chapters. Chapter 11 has three distinct crossings, including a new middle twist. The original chapter 13 time puzzle and the chapter 15 homecoming remain.
 
 This version also includes comfortable touch controls, three-stage hints that pause the puzzle, and immediate completion saves.
