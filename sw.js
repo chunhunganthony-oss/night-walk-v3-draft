@@ -1,4 +1,4 @@
-const VERSION='github-portal-block-v41',CACHE='night-walk-github-'+VERSION,SHELL='./index.html';
+const VERSION='github-safe-landing-v42',CACHE='night-walk-github-'+VERSION,SHELL='./index.html';
 const ASSETS=['./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-180.png','./pwa.js'];
 async function boundedFetch(request){const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),6000);try{return await fetch(request,{cache:'no-store',signal:controller.signal})}finally{clearTimeout(timer)}}
 async function validGame(response){return response&&response.ok&&(await response.clone().text()).includes('const pages=')}
