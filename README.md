@@ -1,4 +1,4 @@
-# Still Smiling · Night Walk
+# Still Smiling · Night Walk V4
 
 [Play all 20 episodes](https://chunhunganthony-oss.github.io/night-walk-v3-draft/) · [Install or download the game](https://chunhunganthony-oss.github.io/night-walk-v3-draft/install.html)
 
@@ -7,7 +7,7 @@
 
 A boy is trying to get home through a city in the rain. Watch the streetlights, listen for the bell, and pay attention to who gets left behind when the bus pulls away.
 
-This V3 update adds episodes 16–20 and a bus ride that connects the two walks home. If you played the first 15, open **Chapters** and choose **16–20** to pick up the story.
+V4 adds episodes 16–20 and a bus ride that connects the two walks home. If you played the first 15, open **Chapters** and choose **16–20** to pick up the story.
 
 On a phone, turn the screen sideways and use the touch controls. On a computer, follow the keys shown in each room. **Save** remembers your chapter in this browser. **Continue** restarts that chapter. Completed chapters stay ticked. Clearing browser data can remove your progress.
 
