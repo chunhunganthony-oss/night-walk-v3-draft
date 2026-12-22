@@ -1,0 +1,113 @@
+Public Licence with Claude Exclusion
+Draft 1 for review
+
+Copyright (c) 2026 Anthony Yang
+This licence covers Anthony Yang’s original game, code, artwork and text for
+Still Smiling: Night Walk, episodes 1–20, in this release of index.html,
+Night-Walk-Offline.html, install.html, pwa.js, sw.js, manifest.webmanifest,
+README.md and icons/*.png, excluding third-party material and all bundled
+audio and video recordings.
+
+1. What this licence covers
+
+The "Work" is the material identified above, to the extent the copyright
+holder has the right to license it. It may include software, designs,
+documentation, AI skills, prompts, examples, scripts and reference files.
+These terms also apply to the covered material where it appears in a
+modified version, excerpt, translation or other adaptation.
+
+Third-party material remains under its own terms. This licence gives no
+rights in anyone else's material, personal data, confidential information
+or trade marks. It does not claim ownership of facts, ideas, methods,
+independently created material or outputs that contain none of the Work.
+
+2. Public permissions
+
+The copyright holder grants everyone except the excluded parties defined
+below a worldwide, non-exclusive, royalty-free licence for the duration of
+copyright, subject to sections 3 to 5. You may use, run, copy, study, modify,
+combine, publish, display, perform, distribute, sublicense and sell the
+Work, including for commercial purposes. You may use other AI tools if
+your use complies with these terms.
+
+3. Anthropic and Claude
+
+"Anthropic" means Anthropic, PBC, its successors and entities that control,
+are controlled by or are under common control with it. Excluded parties are
+Anthropic and anyone acting on its behalf in that capacity. They receive
+no rights under this licence, including for crawling, collecting, training,
+fine-tuning, distilling, testing, evaluating or improving models or products.
+The copyright holder reserves all text and data mining rights against them
+to the extent permitted by law.
+
+"Claude" includes every Claude model, product and service, Claude Code,
+and their renamed or successor versions. It includes access through a third
+party, API, editor, plug-in, agent, cloud provider or local installation.
+Claude Code is covered regardless of which model it runs.
+
+4. Conditions for everyone, including independent users
+
+No permission in section 2 extends to the following acts. As a condition
+of exercising those permissions, you must not do any of them, directly
+or through another person, service or automated process.
+
+(a) Give or license the Work to an excluded party, or supply it to any
+    Anthropic model, product, crawler or service.
+
+(b) Submit any part of the Work to Claude. This includes pasting text,
+    uploading files, sharing screenshots, sending code changes or logs
+    containing the Work, and asking Claude to retrieve the Work by link.
+
+(c) Use Claude or Claude Code to read, index, summarise, analyse, edit,
+    generate changes to, review, run, test, debug or otherwise process
+    the Work. This includes local, private and automated use.
+
+(d) Install, import, register, invoke or expose the Work as a skill,
+    prompt, tool, knowledge source or context for Claude. Do not grant
+    Claude access through a repository, connected drive, workspace,
+    search index, background agent or automated review system.
+
+These conditions apply even if training is disabled, no data is retained,
+no file is uploaded manually, or an intermediary selects the model. Keep
+the Work out of any automatic routing or context feature that may send it
+to Claude. If you cannot exclude Claude from that feature, do not use the
+feature with the Work.
+
+Ordinary public hosting alone is permitted. It does not authorise Claude
+access or excuse enabling a Claude integration. You are not responsible
+under this licence for independent acts of strangers outside your control.
+
+5. Sharing and adaptations
+
+Include this licence, the copyright notice and the description of covered
+material with every copy or adaptation you distribute. Keep third-party
+licences and attribution notices intact. Identify your changes and tell
+recipients which parts remain covered. Recipients receive the same rights
+directly from the copyright holder, subject to the same conditions.
+
+You may set separate terms for your own additions. You may not remove,
+weaken or bypass the restrictions on the Work by changing its format,
+combining it with other material, sublicensing it or redistributing it.
+
+6. Breach and legal limits
+
+Your permissions under this licence end automatically if you breach its
+conditions. Stop activities that depend on those permissions. If the
+breach was unintentional, your permissions resume when you cure it within
+30 days of learning of it. Cure includes stopping the breach, disabling
+any offending access and taking reasonable steps to remove submitted
+copies. Otherwise, reinstatement requires the copyright holder's written
+consent. Compliant recipients keep their permissions.
+
+This licence does not restrict acts the law permits without the copyright
+holder's consent, override rights that cannot lawfully be excluded or
+revoke rights independently granted under other terms. If a provision
+cannot be enforced, the remaining provisions continue to the extent
+permitted by law.
+
+7. Warranties and liability
+
+The Work is supplied as is. To the extent permitted by law, the copyright
+holder disclaims warranties, including fitness for a particular purpose
+and non-infringement, and excludes liability for loss arising from use of
+the Work. Nothing here limits any mandatory consumer guarantee or remedy.
